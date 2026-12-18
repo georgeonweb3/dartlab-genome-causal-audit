@@ -1,0 +1,6 @@
+EXHAUSTIVE total=142400 false_identified=0 false_abstain=8312 (5.84%) reasons={'unknown node': 8312}
+FULL {'status': 'IDENTIFIED_UNDER_ASSUMPTIONS', 'method': 'backdoor', 'adjust': ['z'], 'estimate': 0.0, 'ipw': 0.0, 'scope': 'sample distribution under declared DAG and assumptions only'}
+ONE_ARM z=1 controls only {'status': 'ABSTAIN', 'reason': 'empirical positivity violation'}
+MISSING z=1 absent entirely {'status': 'IDENTIFIED_UNDER_ASSUMPTIONS', 'method': 'backdoor', 'adjust': ['z'], 'estimate': 4.0, 'ipw': 4.0, 'scope': 'sample distribution under declared DAG and assumptions only'}
+IPW_IDENTITY trials=200 max|estimate-ipw|=0.000e+00
+REJECTIONS {"bool_treatment": "ValueError: binary treatment and finite outcome required", "float_adjust": "ValueError: Adjustment values must be bounded categorical strings or integers", "tuple_edges": "ValueError: Invalid edge list"}
